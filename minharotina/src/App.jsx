@@ -8,7 +8,7 @@ function App() {
     <>
       <div>
         <a
-          href="https://www.linkedin.com/in/emmanuel-meireles-silva/"
+          href="https://www.linkedin.com/in/meirelesemmanuel/"
           target="_blank"
           rel="noopener noreferrer"
         >

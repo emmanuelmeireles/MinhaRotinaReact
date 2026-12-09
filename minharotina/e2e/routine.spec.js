@@ -32,7 +32,7 @@ test.describe('Minha rotina', () => {
   test('exibe os links corretos para os perfis', async ({ page }) => {
     await expect(page.getByRole('link', { name: /LinkedIn/i })).toHaveAttribute(
       'href',
-      'https://www.linkedin.com/in/emmanuel-meireles-silva/',
+      'https://www.linkedin.com/in/meirelesemmanuel/',
     )
     await expect(page.getByRole('link', { name: /GitHub/i })).toHaveAttribute(
       'href',
