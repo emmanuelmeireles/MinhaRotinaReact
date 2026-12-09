@@ -9,3 +9,9 @@ npm install
 npx playwright install chromium
 npm run test:e2e
 ```
+
+Os testes cobrem os títulos da página, o contador de likes e os links dos perfis. Para abrir o relatório HTML gerado após a execução:
+
+```sh
+npx playwright show-report
+```
